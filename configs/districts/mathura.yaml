@@ -1,0 +1,8 @@
+district:
+  key: mathura
+  name: Mathura
+  state: Uttar Pradesh
+
+geography:
+  confirmed_assembly_codes: [84, 85]
+  assembly_reference: https://mathura.nic.in/assembly-wise-polling-station-list-2026/

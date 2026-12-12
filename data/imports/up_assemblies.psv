@@ -1,0 +1,403 @@
+Saharanpur|1-Behat|सहारनपुर|बेहट
+Saharanpur|2-Nakur|सहारनपुर|नकुड़
+Saharanpur|3-Saharanpur Nagar|सहारनपुर|सहारनपुर नगर
+Saharanpur|4-Saharanpur|सहारनपुर|सहारनपुर
+Saharanpur|5-Deoband|सहारनपुर|देवबन्द
+Saharanpur|6-Rampur Maniharan (SC)|सहारनपुर|रामपुर मनिहारान (अज0)
+Saharanpur|7-Gangoh|सहारनपुर|गंगोह
+Shamli|8-Kairana|शामली|कैराना
+Shamli|9-Thana Bhawan|शामली|थाना भवन
+Shamli|10-Shamli|शामली|शामली
+Muzaffarnagar|11-Budhana|मुजफ्फरनगर|बुढ़ाना
+Muzaffarnagar|12-Charthawal|मुजफ्फरनगर|चरथावल
+Muzaffarnagar|13-Purqazi (SC)|मुजफ्फरनगर|पुरकाजी (अज0)
+Muzaffarnagar|14-Muzaffar Nagar|मुजफ्फरनगर|मुजफ्फरनगर
+Muzaffarnagar|15-Khatauli|मुजफ्फरनगर|खतौली
+Muzaffarnagar|16-Meerapur|मुजफ्फरनगर|मीरापुर
+Bijnor|17-Najibabad|बिजनौर|नजीबाबाद
+Bijnor|18-Nagina (SC)|बिजनौर|नगीना (अज0)
+Bijnor|19-Barhapur|बिजनौर|बढ़ापुर
+Bijnor|20-Dhampur|बिजनौर|धामपुर
+Bijnor|21-Nehtaur (SC)|बिजनौर|नहटौर (अज0)
+Bijnor|22-Bijnor|बिजनौर|बिजनौर
+Bijnor|23-Chandpur|बिजनौर|चांदपुर
+Bijnor|24-Noorpur|बिजनौर|नूरपुर
+Moradabad|25-Kanth|मुरादाबाद|कांठ
+Moradabad|26-Thakurdwara|मुरादाबाद|ठाकुरद्वारा
+Moradabad|27-Moradabad Rural|मुरादाबाद|मुरादाबाद ग्रामीण
+Moradabad|28-Moradabad Nagar|मुरादाबाद|मुरादाबाद नगर
+Moradabad|29-Kundarki|मुरादाबाद|कुन्दरकी
+Moradabad|30-Bilari|मुरादाबाद|बिलारी
+Sambhal|31-Chandausi (SC)|सम्भल|चंदौसी (अज0)
+Sambhal|32-Asmoli|सम्भल|असमोली
+Sambhal|33-Sambhal|सम्भल|सम्भल
+Sambhal|111-Gunnaur|सम्भल|गुन्नौर
+Rampur|34-Suar|रामपुर|स्वार
+Rampur|35-Chamraua|रामपुर|चमरौवा
+Rampur|36-Bilaspur|रामपुर|बिलासपुर
+Rampur|37-Rampur|रामपुर|रामपुर
+Rampur|38-Milak (SC)|रामपुर|मिलक (अ0जा0)
+Amroha|39-Dhanaura (SC)|अमरोहा|धनौरा (अ0जा0)
+Amroha|40-Naugawan Sadat|अमरोहा|नौगावां सादात
+Amroha|41-Amroha|अमरोहा|अमरोहा
+Amroha|42-Hasanpur|अमरोहा|हसनपुर
+Meerut|43-Siwalkhas|मेरठ|सिवालखास
+Meerut|44-Sardhana|मेरठ|मरकना
+Meerut|45-Hastinapur (SC)|मेरठ|हस्तिनापुर (अ0जा0)
+Meerut|46-Kithore|मेरठ|किठौर
+Meerut|47-Meerut Cantt.|मेरठ|मेरठ कैंटोनमेंट
+Meerut|48-Meerut|मेरठ|मेरठ
+Meerut|49-Meerut South|मेरठ|मेरठ दक्षिण
+Baghpat|50-Chhaprauli|बागपत|छपरौली
+Baghpat|51-Baraut|बागपत|बड़ौत
+Baghpat|52-Baghpat|बागपत|बागपत
+Ghaziabad|53-Loni|गाजियाबाद|लोनी
+Ghaziabad|54-Muradnagar|गाजियाबाद|मुरादनगर
+Ghaziabad|55-Sahibabad|गाजियाबाद|साहिबाबाद
+Ghaziabad|56-Ghaziabad|गाजियाबाद|गाजियाबाद
+Ghaziabad|57-Modi Nagar|गाजियाबाद|मोदी नगर
+Hapur|58-Dhaulana|हापुड़|धौलाना
+Hapur|59-Hapur (SC)|हापुड़|हापुड़ (अ0जा0)
+Hapur|60-Garhmukteshwar|हापुड़|गढ़मुक्तेश्वर
+Gautam Buddha Nagar|61-Noida|गौतम बुद्ध नगर|नोएडा
+Gautam Buddha Nagar|62-Dadri|गौतम बुद्ध नगर|दादरी
+Gautam Buddha Nagar|63-Jewar|गौतम बुद्ध नगर|जैवर
+Bulandshahar|64-Sikandrabad|बुलंदशहर|सिकंदराबाद
+Bulandshahar|65-Bulandshahr|बुलंदशहर|बुलंदशहर
+Bulandshahar|66-Syana|बुलंदशहर|स्याना
+Bulandshahar|67-Anupshahr|बुलंदशहर|अनूपशहर
+Bulandshahar|68-Debai|बुलंदशहर|डिबाई
+Bulandshahar|69-Shikarpur|बुलंदशहर|शिकारपुर
+Bulandshahar|70-Khurja (SC)|बुलंदशहर|खुर्जा (अ0जा0)
+Aligarh|71-Khair (SC)|अलीगढ़|बेयर (अ0जा0)
+Aligarh|72-Barauli|अलीगढ़|बरोली
+Aligarh|73-Atrauli|अलीगढ़|अतरौली
+Aligarh|74-Chharra|अलीगढ़|छुरी
+Aligarh|75-Koil|अलीगढ़|कोल
+Aligarh|76-Aligarh|अलीगढ़|अलीगढ़
+Aligarh|77-Iglas (SC)|अलीगढ़|इगलास (अज0)
+Hathras|78-Hathras (SC)|हाथरस|हाथरस (अज0)
+Hathras|79-Sadabad|हाथरस|सादाबाद
+Hathras|80-Sikandra Rao|हाथरस|सिकन्दर राउ
+Mathura|81-Chhata|मथुरा|छाता
+Mathura|82-Mant|मथुरा|मांट
+Mathura|83-Goverdhan|मथुरा|गोवर्धन
+Agra|84-Mathura|मथुरा|मथुरा
+Agra|85-Baldev (SC)|मथुरा|बलदेव (अज0)
+Agra|86-Etmadpur|आगरा|एत्मादपुर
+Agra|87-Agra Cantt. (SC)|आगरा|आगरा कैन्टोनमेंट (अज0)
+Agra|88-Agra South|आगरा|आगरा दक्षिण
+Agra|89-Agra North|आगरा|आगरा उत्तर
+Agra|90-Agra Rural (SC)|आगरा|आगरा ग्रामीण (अज0)
+Agra|91-Fatehpur Sikri|आगरा|फतेहपुर सीकरी
+Agra|92-Kheragarh|आगरा|खेरागढ़
+Agra|93-Fatehabad|आगरा|फतेहाबाद
+Agra|94-Bah|आगरा|बाह
+Firozabad|95-Tundla (SC)|फिरोजाबाद|टूण्डला (अज0)
+Firozabad|96-Jasrana|फिरोजाबाद|जसराना
+Firozabad|97-Firozabad|फिरोजाबाद|फिरोजाबाद
+Firozabad|98-Shikohabad|फिरोजाबाद|शिकोहाबाद
+Firozabad|99-Sirsaganj|फिरोजाबाद|सिरसागंज
+Kasganj|100-Kasganj|कासगंज|कासगंज
+Kasganj|101-Amanpur|कासगंज|अमांपुर
+Kasganj|102-Patiyali|कासगंज|पटियाली
+Etah|103-Aliganj|एटा|अलीगंज
+Etah|104-Etah|एटा|एटा
+Etah|105-Marhara|एटा|मारहरा
+Etah|106-Jalesar (SC)|एटा|जलेसर (अज0)
+Mainpuri|107-Mainpuri|मैनपुरी|मैनपुरी
+Mainpuri|108-Bhongaon|मैनपुरी|भोगांव
+Mainpuri|109-Kishni (SC)|मैनपुरी|किशनी (अज0)
+Mainpuri|110-Karhal|मैनपुरी|करहल
+Budaun|112-Bisauli (SC)|बदायूं|बिसौली (अ0जा0)
+Budaun|113-Sahaswan|बदायूं|सहसवान
+Budaun|114-Bilsi|बदायूं|बिल्सी
+Budaun|115-Badaun|बदायूं|बदायूं
+Budaun|116-Shekhupur|बदायूं|शेखुपुर
+Budaun|117-Dataganj|बदायूं|दातागंज
+Bareilly|118-Baheri|बरेली|बहेड़ी
+Bareilly|119-Meerganj|बरेली|मीरगंज
+Bareilly|120-Bhojipura|बरेली|भोजीपुरा
+Bareilly|121-Nawabganj|बरेली|नवाबगंज
+Bareilly|122-Faridpur (SC)|बरेली|फरीदपुर (अ0जा0)
+Bareilly|123-Bithari Chainpur|बरेली|बिथरी चैनपुर
+Bareilly|124-Bareilly|बरेली|बरेली
+Bareilly|125-Bareilly Cantt.|बरेली|बरेली कैन्टोनमेंट
+Bareilly|126-Aonla|बरेली|आंवला
+Pilibhit|127-Pilibhit|पीलीभीत|पीलीभीत
+Pilibhit|128-Barkhera|पीलीभीत|बरखेड़ा
+Pilibhit|129-Puranpur (SC)|पीलीभीत|पुरनपुर (अ0जा0)
+Pilibhit|130-Bisalpur|पीलीभीत|बीसलपुर
+Shahjahanpur|131-Katra|शाहजहांपुर|कटरा
+Shahjahanpur|132-Jalalabad|शाहजहांपुर|जलालाबाद
+Shahjahanpur|133-Tilhar|शाहजहांपुर|तिलहर
+Shahjahanpur|134-Powayan (SC)|शाहजहांपुर|पुवायां (अ0जा0)
+Shahjahanpur|135-Shahjahanpur|शाहजहांपुर|शाहजहांपुर
+Shahjahanpur|136-Dadraul|शाहजहांपुर|ददरौल
+Kheri|137-Palia|खीरी|पलिया
+Kheri|138-Nighasan|खीरी|निघासन
+Kheri|139-Gola Gokrannath|खीरी|गोला गोकरननाथ
+Kheri|140-Sri Nagar (SC)|खीरी|श्रीनगर (अ0जा0)
+Kheri|141-Dhaurahra|खीरी|धौरहरा
+Kheri|142-Lakhimpur|खीरी|लखीमपुर
+Kheri|143-Kasta (SC)|खीरी|कस्ता (अ0जा0)
+Kheri|144-Mohammmdi|खीरी|मोहम्मदी
+Sitapur|145-Maholi|सीतापुर|महोली
+Sitapur|146-Sitapur|सीतापुर|सीतापुर
+Sitapur|147-Hargaon (SC)|सीतापुर|हरगांव (अ0ज0)
+Sitapur|148-Laharpur|सीतापुर|लहरपुर
+Sitapur|149-Biswan|सीतापुर|बिसवां
+Sitapur|150-Sevata|सीतापुर|सेवता
+Sitapur|151-Mahmoodabad|सीतापुर|महमूदाबाद
+Sitapur|152-Sidhauli (SC)|सीतापुर|सिधौली (अ0ज0)
+Sitapur|153-Misrikh (SC)|सीतापुर|मिश्रिख (अ0ज0)
+Hardoi|154-Sawayazpur|हरदोई|सवायजपुर
+Hardoi|155-Shahabad|हरदोई|शाहाबाद
+Hardoi|156-Hardoi|हरदोई|हरदोई
+Hardoi|157-Gopamau (SC)|हरदोई|गोपामऊ (अ0ज0)
+Hardoi|158-Sandi (SC)|हरदोई|साण्डी (अ0ज0)
+Hardoi|159-Bilgram-Mallanwan|हरदोई|बिलग्राम-मल्लावां
+Hardoi|160-Balamau (SC)|हरदोई|बालामऊ (अ0ज0)
+Hardoi|161-Sandila|हरदोई|सण्डीला
+Unnao|162-Bangermau|उन्नाव|बांगरमऊ
+Unnao|163-Safipur (SC)|उन्नाव|सफीपुर (अ0ज0)
+Unnao|164-Mohan (SC)|उन्नाव|मोहन (अ0ज0)
+Unnao|165-Unnao|उन्नाव|उन्नाव
+Unnao|166-Bhagwantnagar|उन्नाव|भगवन्त नगर
+Unnao|167-Purwa|उन्नाव|पूरवा
+Lucknow|168-Malihabad (SC)|लखनऊ|मलिहाबाद (अ0ज0)
+Lucknow|169-Bakshi Kaa Talab|लखनऊ|बक्शी का तालाब
+Lucknow|170-Sarojini Nagar|लखनऊ|सरोजनीनगर
+Lucknow|171-Lucknow West|लखनऊ|लखनऊ पश्चिम
+Lucknow|172-Lucknow North|लखनऊ|लखनऊ उत्तर
+Lucknow|173-Lucknow East|लखनऊ|लखनऊ पूर्व
+Lucknow|174-Lucknow Central|लखनऊ|लखनऊ मध्य
+Lucknow|175-Lucknow Cantt.|लखनऊ|लखनऊ कैण्टोनमेण्ट
+Lucknow|176-Mohanlalganj (SC)|लखनऊ|मोहनलालगंज (अ0ज0)
+Amethi|178-Tiloi|अमेठी|तिलोई
+Amethi|184-Jagdishpur (SC)|अमेठी|जगदीशपुर (अ0ज0)
+Amethi|185-Gauriganj|अमेठी|गौरीगंज
+Amethi|186-Amethi|अमेठी|अमेठी
+Rae Bareli|177-Bachhrawan (SC)|रायबरेली|बछरावां (अ0ज0)
+Rae Bareli|179-Harchandpur|रायबरेली|हरचंदपुर
+Rae Bareli|180-Rae Bareli|रायबरेली|रायबरेली
+Rae Bareli|181-Salon (SC)|रायबरेली|सलोन (अ0जा0)
+Rae Bareli|182-Sareni|रायबरेली|सरेनी
+Rae Bareli|183-Unchahar|रायबरेली|ऊँचाहार
+Sultanpur|187-Isauli|सुलतानपुर|इसौली
+Sultanpur|188-Sultanpur|सुलतानपुर|सुलतानपुर
+Sultanpur|189-Sadar|सुलतानपुर|सदर
+Sultanpur|190-Lambhua|सुलतानपुर|लम्भुआ
+Sultanpur|191-Kadipur (SC)|सुलतानपुर|कादीपुर (अ0जा0)
+Farrukhabad|192-Kaimganj (SC)|फर्रूखाबाद|कायमगंज (अ0जा0)
+Farrukhabad|193-Amritpur|फर्रूखाबाद|अमृतपुर
+Farrukhabad|194-Farrukhabad|फर्रूखाबाद|फर्रूखाबाद
+Farrukhabad|195-Bhojpur|फर्रूखाबाद|भोजपुर
+Kannauj|196-Chhibramau|कन्नौज|छिबरामऊ
+Kannauj|197-Tirwa|कन्नौज|तिवी
+Kannauj|198-Kannauj (SC)|कन्नौज|कन्नौज (अ0जा0)
+Etawah|199-Jaswantnagar|इटावा|जसवन्तनगर
+Etawah|200-Etawah|इटावा|इटावा
+Etawah|201-Bharthana (SC)|इटावा|भरथना (अ0जा0)
+Auraiya|202-Bidhuna|औरैया|बिधूना
+Auraiya|203-Dibiyapur|औरैया|दिबियापुर
+Auraiya|204-Auraiya (SC)|औरैया|औरैया (अ0जा0)
+Kanpur Dehat|205-Rasulabad (SC)|कानपुर देहात|रसूलाबाद (अ0जा0)
+Kanpur Dehat|206-Akbarpur - Raniya|कानपुर देहात|अकबरपुर-रनिया
+Kanpur Dehat|207-Sikandra|कानपुर देहात|सिकन्दरा
+Kanpur Dehat|208-Bhognipur|कानपुर देहात|भोगनीपुर
+Kanpur Nagar|209-Bilhaur (SC)|कानपुर नगर|बिल्हौर (अ0जा0)
+Kanpur Nagar|210-Bithoor|कानपुर नगर|बिठूर
+Kanpur Nagar|211-Kalyanpur|कानपुर नगर|कल्याणपुर
+Kanpur Nagar|212-Govindnagar|कानपुर नगर|गोविन्दनगर
+Kanpur Nagar|213-Sishamau|कानपुर नगर|सीसामऊ
+Kanpur Nagar|214-Arya Nagar|कानपुर नगर|आर्य नगर
+Kanpur Nagar|215-Kidwai Nagar|कानपुर नगर|किदवई नगर
+Kanpur Nagar|216-Kanpur Cantt.|कानपुर नगर|कानपुर कैंटोनमेंट
+Kanpur Nagar|217-Maharajpur|कानपुर नगर|महाराजपुर
+Kanpur Nagar|218-Ghatampur (SC)|कानपुर नगर|घाटमपुर (अ0जा0)
+Jalaun|219-Madhaugarh|जालौन|माधौगढ़
+Jalaun|220-Kalpi|जालौन|कालपी
+Jalaun|221-Orai (SC)|जालौन|उरई (अजा0)
+Jhansi|222-Babina|झांसी|बबीना
+Jhansi|223-Jhansi Nagar|झांसी|झांसी नगर
+Jhansi|224-Mauranipur (SC)|झांसी|मऊरानीपुर (अजा0)
+Jhansi|225-Garautha|झांसी|गरौठा
+Lalitpur|226-Lalitpur|ललितपुर|ललितपुर
+Lalitpur|227-Mehroli (SC)|ललितपुर|महरोनी (अजा0)
+Hamirpur|228-Hamirpur|हमीरपुर|हमीरपुर
+Hamirpur|229-Rath (SC)|हमीरपुर|राठ (अजा0)
+Mahoba|230-Mahoba|महोबा|महोबा
+Mahoba|231-Charkhari|महोबा|चरखारी
+Banda|232-Tindwari|बांदा|तिंदवारी
+Banda|233-Baberu|बांदा|बबेरू
+Banda|234-Naraini (SC)|बांदा|नरैनी (अजा0)
+Banda|235-Banda|बांदा|बांदा
+Chitrakoot|236-Chitrakoot|चित्रकूट|चित्रकूट
+Chitrakoot|237-Manikpur|चित्रकूट|मानिकपुर
+Fatehpur|238-Jahanabad|फतेहपुर|जहनाबाद
+Fatehpur|239-Bindki|फतेहपुर|बिन्दकी
+Fatehpur|240-Fatehpur|फतेहपुर|फतेहपुर
+Fatehpur|241-Ayah Shah|फतेहपुर|अयाह शाह
+Fatehpur|242-Husainganj|फतेहपुर|हुसैनगंज
+Fatehpur|243-Khaga (SC)|फतेहपुर|खागा (अजा0)
+Pratapgarh|244-Rampur Khas|प्रतापगढ़|रामपुर खास
+Pratapgarh|245-Babaganj (SC)|प्रतापगढ़|बाबागंज (अजा0)
+Pratapgarh|246-Kunda|प्रतापगढ़|कुंडा
+Pratapgarh|247-Vishwanath Ganj|प्रतापगढ़|विधानाथगंज
+Pratapgarh|248-Pratapgarh|प्रतापगढ़|प्रतापगढ़
+Pratapgarh|249-Patti|प्रतापगढ़|पट्टी
+Pratapgarh|250-Raniganj|प्रतापगढ़|रानीगंज
+Kaushambi|251-Sirathu|कौशाम्बी|सिराथू
+Kaushambi|252-Manjhanpur (SC)|कौशाम्बी|मंझनपुर (अजा0)
+Kaushambi|253-Chail|कौशाम्बी|चायल
+Prayagraj|254-Phaphamau|प्रयागराज|फाफामऊ
+Prayagraj|255-Soraon (SC)|प्रयागराज|सौरांव (अज0)
+Prayagraj|256-Phulpur|प्रयागराज|फूलपुर
+Prayagraj|257-Pratappur|प्रयागराज|प्रतापपुर
+Prayagraj|258-Handia|प्रयागराज|हण्डिया
+Prayagraj|259-Meja|प्रयागराज|मेजा
+Prayagraj|260-Karachhana|प्रयागराज|करछना
+Prayagraj|261-Allahabad West|प्रयागराज|इलाहाबाद पश्चिम
+Prayagraj|262-Allahabad North|प्रयागराज|इलाहाबाद उत्तर
+Prayagraj|263-Allahabad South|प्रयागराज|इलाहाबाद दक्षिण
+Prayagraj|264-Bara (SC)|प्रयागराज|बारा (अज0)
+Barabanki|265-Koraon (SC)|प्रयागराज|कोरांव (अज0)
+Barabanki|266-Kursi|बाराबंकी|कुर्सी
+Barabanki|267-Ram Nagar|बाराबंकी|राम नगर
+Barabanki|268-Barabanki|बाराबंकी|बाराबंकी
+Barabanki|269-Zaidpur (SC)|बाराबंकी|जैदपुर (अज0)
+Barabanki|270-Dariyabad|बाराबंकी|दरियाबाद
+Barabanki|272-Haidergarh (SC)|बाराबंकी|हैदरगढ़ (अज0)
+Ayodhya|271-Rudauli|अयोध्या|रूदौली
+Ayodhya|273-Milkipur (SC)|अयोध्या|मिल्कीपुर (अज0)
+Ayodhya|274-Bikapur|अयोध्या|बीकापुर
+Ayodhya|275-Ayodhya|अयोध्या|अयोध्या
+Ayodhya|276-Goshainganj|अयोध्या|गोशाईंगंज
+Ambedkar Nagar|277-Katehari|अम्बेडकर नगर|केटहरी
+Ambedkar Nagar|278-Tanda|अम्बेडकर नगर|टाण्डा
+Ambedkar Nagar|279-Alapur (SC)|अम्बेडकर नगर|आलापुर (अज0)
+Ambedkar Nagar|280-Jalalpur|अम्बेडकर नगर|जलालपुर
+Ambedkar Nagar|281-Akbarpur|अम्बेडकर नगर|अकबरपुर
+Bahraich|282-Balha (SC)|बहराइच|बलहा (अज0)
+Bahraich|283-Nanpara|बहराइच|नानपारा
+Bahraich|284-Matera|बहराइच|मटेरा
+Bahraich|285-Mahasi|बहराइच|महसी
+Bahraich|286-Bahraich|बहराइच|बहराइच
+Bahraich|287-Payagpur|बहराइच|पयागपुर
+Bahraich|288-Kaiserganj|बहराइच|कैसरगंज
+Shrawasti|289-Bhinga|श्रावस्ती|भिनगा
+Shrawasti|290-Shrawasti|श्रावस्ती|श्रावस्ती
+Balrampur|291-Tulsipur|बलरामपुर|तुलसीपुर
+Balrampur|292-Gainsari|बलरामपुर|गैंसड़ी
+Balrampur|293-Utraula|बलरामपुर|उतरौला
+Balrampur|294-Balrampur (SC)|बलरामपुर|बलरामपुर (अ0ज0)
+Gonda|295-Mehnaun|गोंडा|मेहनोन
+Gonda|296-Gonda|गोंडा|गोंडा
+Gonda|297-Katra Bazar|गोंडा|कटरा बाजार
+Gonda|298-Colonelganj|गोंडा|कर्नलगंज
+Gonda|299-Tarabganj|गोंडा|तरबगंज
+Gonda|300-Mankapur (SC)|गोंडा|मनकापुर (अ0ज0)
+Gonda|301-Gaura|गोंडा|गौरा
+Siddharthnagar|302-Shohratgarh|सिद्धार्थनगर|शोहरतगढ़
+Siddharthnagar|303-Kapilvastu (SC)|सिद्धार्थनगर|कपिलवस्तु (अ0ज0)
+Siddharthnagar|304-Bansi|सिद्धार्थनगर|बांसी
+Siddharthnagar|305-Itwa|सिद्धार्थनगर|इटवा
+Siddharthnagar|306-Domariyaganj|सिद्धार्थनगर|डुमरियागंज
+Basti|307-Harraiya|बस्ती|हरैया
+Basti|308-Kaptanganj|बस्ती|कमतानगंज
+Basti|309-Rudhauli|बस्ती|रुधौली
+Basti|310-Basti Sadar|बस्ती|बस्ती सदर
+Basti|311-Mahadewa (SC)|बस्ती|महादेवा (अ0ज0)
+Sant Kabir Nagar|312-Menhdawal|संत कबीर नगर|मेंहदावल
+Sant Kabir Nagar|313-Khalilabad|संत कबीर नगर|खलीलाबाद
+Sant Kabir Nagar|314-Dhanghata (SC)|संत कबीर नगर|धनघटा (अ0ज0)
+Maharajganj|315-Pharenda|महराजगंज|फरेन्दा
+Maharajganj|316-Nautanwa|महराजगंज|नौतनवा
+Maharajganj|317-Siswa|महराजगंज|सिसवा
+Maharajganj|318-Maharajganj (SC)|महराजगंज|महराजगंज (अ0ज0)
+Maharajganj|319-Paniyra|महराजगंज|पनियरा
+Gorakhpur|320-Caimpiyarganj|गोरखपुर|कैम्पियरगंज
+Gorakhpur|321-Pipraich|गोरखपुर|पिपराइच
+Gorakhpur|322-Gorakhpur Urban|गोरखपुर|गोरखपुर शहर
+Gorakhpur|323-Gorakhpur Rural|गोरखपुर|गोरखपुर ग्रामीण
+Gorakhpur|324-Sahajanwa|गोरखपुर|सहजनवा
+Kushi Nagar|325-Khajani (SC)|गोरखपुर|खजनी (अ0ज0)
+Kushi Nagar|326-Chauri-Chaura|गोरखपुर|चौरी-चौरा
+Kushi Nagar|327-Bansgaon (SC)|गोरखपुर|बारामां (अ0जा0)
+Kushi Nagar|328-Chillupar|गोरखपुर|चिल्लूपुर
+Kushi Nagar|329-Khadda|कुशी नगर|खड्डा
+Kushi Nagar|330-Padrauna|कुशी नगर|पडरौना
+Kushi Nagar|331-Tamkuhi Raj|कुशी नगर|तमकुही राज
+Kushi Nagar|332-Fazilnagar|कुशी नगर|फाजिलनगर
+Kushi Nagar|333-Kushinagar|कुशी नगर|कुशीनगर
+Kushi Nagar|334-Hata|कुशी नगर|हाटा
+Kushi Nagar|335-Ramkola (SC)|कुशी नगर|रामकोला (अ0जा0)
+Deoria|336-Rudrapur|देवरिया|रूद्रपुर
+Deoria|337-Deoria|देवरिया|देवरिया
+Deoria|338-Pathardeva|देवरिया|पथरदेवा
+Deoria|339-Rampur Karkhana|देवरिया|रामपुर कारखाना
+Deoria|340-Bhatpar Rani|देवरिया|भाटपार रानी
+Deoria|341-Salempur (SC)|देवरिया|सलेमपुर (अ0जा0)
+Deoria|342-Barhaj|देवरिया|बरहज
+Azamgarh|343-Atrauliya|आज़मगढ़|अतरौलिया
+Azamgarh|344-Gopalpur|आज़मगढ़|गोपालपुर
+Azamgarh|345-Sagri|आज़मगढ़|सगड़ी
+Azamgarh|346-Mubarakpur|आज़मगढ़|मुबारकपुर
+Azamgarh|347-Azamgarh|आज़मगढ़|आजमगढ़
+Azamgarh|348-Nizamabad|आज़मगढ़|निजामाबाद
+Azamgarh|349-Phoolpur-Pawai|आज़मगढ़|फूलपुर-पवई
+Azamgarh|350-Didarganj|आज़मगढ़|दीदारगंज
+Azamgarh|351-Lalganj (SC)|आज़मगढ़|लालगंज (अ0जा0)
+Azamgarh|352-Mehnagar (SC)|आज़मगढ़|मेहनगर (अ0जा0)
+Mau|353-Madhuban|मऊ|मधुबन
+Mau|354-Ghosi|मऊ|घोसी
+Mau|355-Muhammadabad- Gohna (SC)|मऊ|मुहम्मदाबाद गोहना (अ0जा0)
+Mau|356-Mau|मऊ|मऊ
+Ballia|357-Belthara Road (SC)|बलिया|बेल्थरा रोड (अ0जा0)
+Ballia|358-Rasara|बलिया|रसड़ा
+Ballia|359-Sikanderpur|बलिया|सिकन्दरपुर
+Ballia|360-Phephana|बलिया|फेफना
+Ballia|361-Ballia Nagar|बलिया|बलिया नगर
+Ballia|362-Bansdih|बलिया|बांसडीह
+Ballia|363-Bairia|बलिया|बैरिया
+Jaunpur|364-Badlapur|जौनपुर|बदलापुर
+Jaunpur|365-Shahganj|जौनपुर|शाहगंज
+Jaunpur|366-Jaunpur|जौनपुर|जौनपुर
+Jaunpur|367-Malhani|जौनपुर|मल्हनी
+Jaunpur|368-Mungra Badshahpur|जौनपुर|मुंगरा बादशाहपुर
+Jaunpur|369-Machhlishahr (SC)|जौनपुर|मछलीशहर (अजा०)
+Jaunpur|370-Mariyahu|जौनपुर|मड़ियाहूं
+Jaunpur|371-Zafrabad|जौनपुर|जफराबाद
+Jaunpur|372-Kerakat (SC)|जौनपुर|केराकत (अजा०)
+Ghazipur|373-Jakhanian (SC)|गाजीपुर|जखनियां (अजा०)
+Ghazipur|374-Saidpur (SC)|गाजीपुर|सैदपुर (अजा०)
+Ghazipur|375-Ghazipur|गाजीपुर|गाजीपुर
+Ghazipur|376-Jangipur|गाजीपुर|जंगीपुर
+Ghazipur|377-Zahoorabad|गाजीपुर|जमानियां
+Ghazipur|378-Mohammadabad|गाजीपुर|मोहम्मदाबाद
+Ghazipur|379-Zamania|गाजीपुर|जमानियां
+Chandauli|380-Mughalsarai|चन्दौली|मुगलसराय
+Chandauli|381-Sakaldiha|चन्दौली|सकलडीहा
+Chandauli|382-Saiyadraja|चन्दौली|सैयदराजा
+Chandauli|383-Chakia (SC)|चन्दौली|चकिया (अजा०)
+Varanasi|384-Pindra|वाराणसी|पिण्ड्रा
+Varanasi|385-Ajagara (SC)|वाराणसी|अजगरा (अजा०)
+Varanasi|386-Shivpur|वाराणसी|शिवपुर
+Varanasi|387-Rohaniya|वाराणसी|रोहनियां
+Varanasi|388-Varanasi North|वाराणसी|वाराणसी उत्तर
+Varanasi|389-Varanasi South|वाराणसी|वाराणसी दक्षिण
+Varanasi|390-Varanasi Cantt.|वाराणसी|वाराणसी कैण्टोनमेंट
+Varanasi|391-Sevapuri|वाराणसी|सेवापुरी
+Bhadohi|392-Bhadohi|भदोही|भदोही
+Bhadohi|393-Gyanpur|भदोही|ज्ञानपुर
+Bhadohi|394-Aurai (SC)|भदोही|औराई (अजा०)
+Mirzapur|395-Chhanbey (SC)|मिजीपुर|छानबे (अजा०)
+Mirzapur|396-Mirzapur|मिजीपुर|मिजीपुर
+Mirzapur|397-Majhawan|मिजीपुर|मझवां
+Mirzapur|398-Chunar|मिजीपुर|चुनार
+Mirzapur|399-Marihan|मिजीपुर|महिदान
+Sonbhadra|400-Ghorawal|सोनभद्र|घोरावल
+Sonbhadra|401-Robertsganj|सोनभद्र|रॉबर्ट्सगंज
+Sonbhadra|402-Obra (ST)|सोनभद्र|ओबरा (अ0ज0जा0)
+Sonbhadra|403-Duddhi (ST)|सोनभद्र|दुद्धी (अ0ज0जा0)

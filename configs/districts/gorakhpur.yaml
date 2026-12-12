@@ -1,0 +1,8 @@
+district:
+  key: gorakhpur
+  name: Gorakhpur
+  state: Uttar Pradesh
+
+geography:
+  confirmed_assembly_codes: [325, 326, 327, 328]
+  assembly_reference: https://gorakhpur.nic.in/constituencies/

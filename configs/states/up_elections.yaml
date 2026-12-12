@@ -1,0 +1,48 @@
+state: Uttar Pradesh
+country: India
+district_count: 75
+election_year: 2022
+gazette_date: "2025-08-06"
+district_configs: [mathura, prayagraj, gorakhpur]
+sources:
+  - id: dfs_directory
+    adapter: national_schemes
+    base_url: https://financialservices.gov.in/schemes-and-services
+    config:
+      file: data/imports/dfs_directory.psv
+      sha256: 579fb3bbc05f2e02b676ec5024adda65efa8f33494ebfda9910e59c236e02f81
+      expected_count: 7
+      captured_at: "2026-12-12T06:51:32Z"
+      labels:
+        - [BANKING, प्रधानमंत्री जन धन योजना]
+        - [INSURANCE, प्रधानमंत्री सुरक्षा बीमा योजना]
+        - [INSURANCE, प्रधानमंत्री जीवन ज्योति बीमा योजना]
+        - [PENSION, अटल पेंशन योजना]
+        - [CREDIT, प्रधानमंत्री मुद्रा योजना]
+        - [CREDIT, स्टैंड अप इंडिया]
+        - [PENSION, एकीकृत पेंशन योजना]
+  - id: up_assemblies
+    adapter: assembly_directory
+    base_url: https://egazette.gov.in/WriteReadData/2025/265404.pdf
+    config:
+      file: data/imports/up_assemblies.psv
+      sha256: 4705f913b25bc69d0f8d013b54a8b3590cfdaec1a208d0637f7276786b2596f3
+      expected_count: 403
+      captured_at: "2026-12-12T06:48:51Z"
+  - id: up_parliament
+    adapter: parliament_directory
+    base_url: https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIhDdiug%2BcfNuyNw18VbQyX4ytYYT1mZfnv91aSRW9dyU35NzLWOLO770pAfWh4kL0t2DL6R6ejFIaHyi4sj1oGpt6ybm3x8d7llFBKReV90%2BdOFtn933icz0MOeiesxvsQ%3D%3D
+    config:
+      file: data/imports/up_parliament.psv
+      sha256: 646e4e06b09cc180a5970181c69fb41c7b71ec81d042c47a03211ca20ef1e863
+      expected_count: 80
+      captured_at: "2026-12-12T06:48:51Z"
+  - id: up_results_2022
+    adapter: assembly_results
+    base_url: https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgItW4eTUyTFD%2BDUyB1G1fBKOuW00SdZqELiEOB05oPhRO74%2F4p%2BuSikD0u7%2BVrCmQyhaJANaxWi%2FXMLUEuMmRVRLJ2%2BdBIBswoUnKE3KB7EMq
+    config:
+      file: data/imports/up_results_2022.psv
+      sha256: 5e5b75295c9b25420fe8a6e8875e4ee16f5e7f084ef82542e04f8cf427121545
+      prior_sha256: 3d97d83fae98fbcf3d2575c823c996912be21f1cd989273a1b63eee5689d4174
+      expected_count: 4442
+      captured_at: "2026-12-12T06:48:51Z"

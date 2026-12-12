@@ -1,0 +1,12 @@
+state:
+  name: Uttar Pradesh
+  name_hi: उत्तर प्रदेश
+  aliases:
+    - UP
+    - उत्तर प्रदेश
+    - यू.पी.
+  country: India
+  lgd_code: "9"
+  lgd_code_note: "Standard LGD state code 9 for Uttar Pradesh; verify against latest LGD CSV export."
+  default_language: hi
+  timezone: Asia/Kolkata

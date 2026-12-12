@@ -1,0 +1,192 @@
+sources:
+  - source_key: prayagraj_nic_geography
+    name: District Prayagraj Geography Pages
+    department: District Administration, Prayagraj (NIC S3WaaS)
+    official_url: https://prayagraj.nic.in/administrative-setup/
+    data_categories: ["GEOGRAPHY", "TEHSILS", "BLOCKS", "VILLAGES", "CONSTITUENCIES"]
+    geographic_coverage: Prayagraj District, Uttar Pradesh
+    access_method: HTML_LIST
+    api_available: false
+    auth_required: false
+    licensing_conditions: Public Government Portal (District Administration Prayagraj)
+    automation_restrictions: "robots.txt HTTP 204; rate-limit <= 0.5 rps"
+    pagination_method: Sub-pages per Tehsil
+    data_freshness_notes: Audited 2026-12-04 HTTP 200
+    expected_frequency_hours: 720
+    status: AUTOMATION_APPROVED
+
+  - source_key: prayagraj_nic_announcements
+    name: District Prayagraj Announcements
+    department: District Administration, Prayagraj (NIC S3WaaS)
+    official_url: https://prayagraj.nic.in/notice_category/announcements/
+    data_categories: ["NOTICES", "ANNOUNCEMENTS"]
+    geographic_coverage: Prayagraj District, Uttar Pradesh
+    access_method: HTML_LIST
+    api_available: false
+    auth_required: false
+    licensing_conditions: Public Government Portal
+    automation_restrictions: "robots.txt HTTP 204; PDFs hosted on cdn.s3waas.gov.in"
+    pagination_method: WordPress pagination
+    data_freshness_notes: Audited 2026-12-04 HTTP 200; notices through Nov 2026
+    expected_frequency_hours: 12
+    status: AUTOMATION_APPROVED
+
+  - source_key: prayagraj_nic_tenders
+    name: District Prayagraj Active Tenders
+    department: District Administration, Prayagraj (NIC S3WaaS)
+    official_url: https://prayagraj.nic.in/notice_category/tenders/
+    data_categories: ["TENDERS"]
+    geographic_coverage: Prayagraj District, Uttar Pradesh
+    access_method: HTML_LIST
+    api_available: false
+    auth_required: false
+    licensing_conditions: Public Government Portal
+    automation_restrictions: "robots.txt HTTP 204"
+    pagination_method: WordPress pagination
+    data_freshness_notes: Audited 2026-12-04 HTTP 200
+    expected_frequency_hours: 12
+    status: AUTOMATION_APPROVED
+
+  - source_key: prayagraj_nic_past_tenders
+    name: District Prayagraj Past Tenders Archive
+    department: District Administration, Prayagraj (NIC S3WaaS)
+    official_url: https://prayagraj.nic.in/past-notices/tenders/index.html/
+    data_categories: ["TENDERS", "ARCHIVE"]
+    geographic_coverage: Prayagraj District, Uttar Pradesh
+    access_method: HTML_LIST
+    api_available: false
+    auth_required: false
+    licensing_conditions: Public Government Portal
+    automation_restrictions: "robots.txt HTTP 204"
+    pagination_method: WordPress pagination
+    data_freshness_notes: Audited 2026-12-04 HTTP 200; 2025-2026 tender archive
+    expected_frequency_hours: 168
+    status: AUTOMATION_APPROVED
+
+  - source_key: prayagraj_nic_recruitment
+    name: District Prayagraj Recruitment Notices
+    department: District Administration, Prayagraj (NIC S3WaaS)
+    official_url: https://prayagraj.nic.in/notice_category/recruitment/
+    data_categories: ["NOTICES", "RECRUITMENT"]
+    geographic_coverage: Prayagraj District, Uttar Pradesh
+    access_method: HTML_LIST
+    api_available: false
+    auth_required: false
+    licensing_conditions: Public Government Portal
+    automation_restrictions: "robots.txt HTTP 204"
+    pagination_method: WordPress pagination
+    data_freshness_notes: Audited 2026-12-04 HTTP 200
+    expected_frequency_hours: 24
+    status: AUTOMATION_APPROVED
+
+  - source_key: pda_prayagraj
+    name: Prayagraj Development Authority
+    department: Prayagraj Development Authority (PDA)
+    official_url: https://www.pdaprayagraj.org/
+    data_categories: ["URBAN_PROJECTS", "TENDERS", "MASTER_PLAN"]
+    geographic_coverage: Prayagraj Urban Area
+    access_method: HTML_LIST
+    api_available: false
+    auth_required: false
+    licensing_conditions: Public Authority Portal
+    automation_restrictions: "robots.txt 404; scanned PDFs require OCR"
+    pagination_method: Single page tables/lists
+    data_freshness_notes: Audited 2026-12-04 HTTP 200
+    expected_frequency_hours: 24
+    status: ACCESS_VERIFIED
+
+  - source_key: prayagraj_mc
+    name: Prayagraj Municipal Corporation
+    department: Prayagraj Nagar Nigam
+    official_url: https://www.prayagrajmc.up.gov.in/CitizenHome.html
+    data_categories: ["URBAN_WARDS", "ZONES", "NOTICES"]
+    geographic_coverage: Prayagraj Municipal Corporation
+    access_method: HTML_LIST
+    api_available: false
+    auth_required: false
+    licensing_conditions: Public ULB Portal
+    automation_restrictions: "robots.txt 404; query-parameter info pages"
+    pagination_method: RowId detail endpoints
+    data_freshness_notes: Audited 2026-12-04 HTTP 200
+    expected_frequency_hours: 24
+    status: ACCESS_VERIFIED
+
+  - source_key: lgd_portal
+    name: Local Government Directory (LGD)
+    department: Ministry of Panchayati Raj, GoI
+    official_url: https://lgdirectory.gov.in/
+    data_categories: ["GEOGRAPHY", "LGD_CODES"]
+    geographic_coverage: India
+    access_method: MANUAL_UPLOAD
+    api_available: true
+    auth_required: true
+    licensing_conditions: Government of India Open Directory
+    automation_restrictions: "OWASP CSRF + CAPTCHA gated public downloads; do not scrape"
+    pagination_method: Session Form
+    data_freshness_notes: Audited 2026-12-04 HTTP 200 (CAPTCHA observed)
+    expected_frequency_hours: 720
+    status: MANUAL_IMPORT
+
+  - source_key: ogd_india_api
+    name: Open Government Data (OGD) Platform India
+    department: NIC / MeitY, GoI
+    official_url: https://data.gov.in/apis
+    data_categories: ["LGD_CATALOG", "OPEN_DATASETS"]
+    geographic_coverage: India
+    access_method: REST_API
+    api_available: true
+    auth_required: true
+    licensing_conditions: GODL-India
+    automation_restrictions: "robots.txt Disallow: / on web; requires official API key on api.data.gov.in"
+    pagination_method: API offset/limit
+    data_freshness_notes: Audited 2026-12-04
+    expected_frequency_hours: 168
+    status: BLOCKED
+
+  - source_key: myscheme_gov
+    name: myScheme Portal
+    department: MeitY / NeGD, GoI
+    official_url: https://www.myscheme.gov.in/
+    data_categories: ["SCHEMES"]
+    geographic_coverage: India & States
+    access_method: HTML_LIST
+    api_available: false
+    auth_required: false
+    licensing_conditions: Public GoI Portal
+    automation_restrictions: "robots.txt Allow: / with sitemap.xml"
+    pagination_method: Sitemap XML
+    data_freshness_notes: Audited 2026-12-04 HTTP 200
+    expected_frequency_hours: 168
+    status: ACCESS_VERIFIED
+
+  - source_key: etender_up
+    name: Uttar Pradesh e-Procurement (NICGEP)
+    department: Government of Uttar Pradesh / NIC
+    official_url: https://etender.up.nic.in/
+    data_categories: ["TENDERS"]
+    geographic_coverage: Uttar Pradesh
+    access_method: MANUAL_UPLOAD
+    api_available: false
+    auth_required: true
+    licensing_conditions: State eProcurement Portal
+    automation_restrictions: "Tapestry session & anti-automation notice gate"
+    pagination_method: Session Form
+    data_freshness_notes: Audited 2026-12-04
+    expected_frequency_hours: 24
+    status: MANUAL_IMPORT
+
+  - source_key: egramswaraj
+    name: eGramSwaraj Portal
+    department: Ministry of Panchayati Raj, GoI
+    official_url: https://egramswaraj.gov.in/
+    data_categories: ["PANCHAYAT_PLANS", "PANCHAYAT_WORKS"]
+    geographic_coverage: Rural India
+    access_method: MANUAL_UPLOAD
+    api_available: false
+    auth_required: false
+    licensing_conditions: Public GoI Portal
+    automation_restrictions: "CAPTCHA cues on interactive reports"
+    pagination_method: Session Form
+    data_freshness_notes: Audited 2026-12-04
+    expected_frequency_hours: 168
+    status: MANUAL_IMPORT

@@ -1,0 +1,10 @@
+country:
+  name: India
+  name_hi: भारत
+  iso_code: IN
+  lgd_code: null
+  default_language: hi
+  supported_languages:
+    - hi
+    - en
+  timezone: Asia/Kolkata

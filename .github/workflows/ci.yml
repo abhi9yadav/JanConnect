@@ -1,0 +1,51 @@
+name: JanConnect CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend-and-jandata:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: janconnect
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Verify Alembic migrations
+        env:
+          DATABASE_URL: sqlite:///./ci_mig.db
+        run: |
+          alembic -c backend/alembic.ini upgrade head
+          rm -f ci_mig.db
+      - name: Validate Prayagraj district config
+        run: python -m jandata.cli district validate --config configs/districts/prayagraj.yaml
+      - name: Run pytest suite
+        run: pytest -v
+
+  frontend-builds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build Admin Dashboard
+        working-directory: janconnect/apps/admin
+        run: |
+          npm ci || npm install
+          npm run build
+      - name: Build Citizen Web App
+        working-directory: janconnect/apps/web
+        run: |
+          npm ci || npm install
+          npm run build

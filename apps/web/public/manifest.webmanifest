@@ -1,0 +1,11 @@
+{
+  "name": "JanConnect — जनकनेक्ट",
+  "short_name": "JanConnect",
+  "description": "Independent hyperlocal civic information and development tracker for India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f2942",
+  "lang": "hi",
+  "icons": []
+}

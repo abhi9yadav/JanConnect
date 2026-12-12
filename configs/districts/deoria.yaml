@@ -1,0 +1,33 @@
+district:
+  key: deoria
+  name: Deoria
+  name_hi: देवरिया
+  state: Uttar Pradesh
+geography:
+  auto_create_communities: false
+sources:
+  - id: deoria_nic_assembly
+    adapter: reviewed_assembly_table
+    base_url: https://deoria.nic.in/assembly-constituency/
+    enabled: false
+    config:
+      file: data/imports/deoria_assembly.psv
+      sha256: 80b41789f575b04ae9ad8ce3e0585f256e54475f42452b19cc58c4a579d79c7a
+      captured_at: "2026-12-12T06:19:35Z"
+      source_updated: "2018-04-11"
+      expected_count: 7
+      aliases:
+        "337": ["Deoria"]
+      alias_source: https://deoria.nic.in/enumeration-form-details-2025/
+  - id: deoria_pc66_2024
+    adapter: reviewed_candidate_register
+    base_url: https://deoria.nic.in/lok-sabha-ge-2024-candidate-expenditure/
+    enabled: false
+    config:
+      file: data/imports/deoria_pc66_2024.psv
+      sha256: b768fd20a20f03cdfbfdeb1ecbf542b2b76e7c6ef268d9a9bc9eae80de2078a4
+      captured_at: "2026-12-12T06:29:52Z"
+      source_updated: "2024-07-01"
+      election_year: 2024
+      parliamentary_code: "66"
+      expected_count: 7

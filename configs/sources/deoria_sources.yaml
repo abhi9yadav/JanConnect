@@ -1,0 +1,20 @@
+sources:
+  - source_key: deoria_nic_assembly
+    name: Deoria Assembly Constituency
+    department: District Administration, Deoria
+    official_url: https://deoria.nic.in/assembly-constituency/
+    geographic_coverage: Deoria, Uttar Pradesh
+    data_categories: [GEOGRAPHY, CONSTITUENCIES]
+    access_method: MANUAL_UPLOAD
+    status: MANUAL_IMPORT
+    automation_restrictions: Reviewed table extract only. No scheduled requests.
+    data_freshness_notes: District page last updated 11 April 2018.
+  - source_key: deoria_pc66_2024
+    name: Lok Sabha GE 2024 Candidate Expenditure
+    department: District Administration, Deoria
+    official_url: https://deoria.nic.in/lok-sabha-ge-2024-candidate-expenditure/
+    geographic_coverage: Deoria parliamentary constituency, Uttar Pradesh
+    data_categories: [CANDIDATE_REGISTER]
+    access_method: MANUAL_UPLOAD
+    status: MANUAL_IMPORT
+    automation_restrictions: Reviewed Candidate Schedule extract only.

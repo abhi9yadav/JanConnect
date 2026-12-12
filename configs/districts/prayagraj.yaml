@@ -1,0 +1,87 @@
+district:
+  key: prayagraj
+  name: Prayagraj
+  name_hi: प्रयागराज
+  aliases:
+    - Allahabad
+    - प्रयागराज
+    - इलाहाबाद
+  historical_aliases:
+    - Allahabad
+    - इलाहाबाद
+  state: Uttar Pradesh
+  country: India
+  lgd_code: null
+  census_2011_code: null
+  enabled: true
+  default_language: hi
+  timezone: Asia/Kolkata
+
+geography:
+  confirmed_assembly_codes: [265]
+  assembly_reference: https://prayagraj.nic.in/list-of-assembly-constituencies/
+  authorized_lgd_csv: null
+  portal_geography_source: prayagraj_nic_geography
+  auto_create_communities: true
+
+sources:
+  - id: prayagraj_nic_geography
+    adapter: district_geography_html
+    base_url: https://prayagraj.nic.in
+    enabled: true
+    rate_limit_rps: 0.5
+    schedule_cron: "0 3 1 * *"
+
+  - id: prayagraj_nic_announcements
+    adapter: district_s3waas_notices
+    base_url: https://prayagraj.nic.in/notice_category/announcements/
+    enabled: true
+    rate_limit_rps: 0.5
+    schedule_cron: "0 */12 * * *"
+
+  - id: prayagraj_nic_tenders
+    adapter: district_s3waas_notices
+    base_url: https://prayagraj.nic.in/notice_category/tenders/
+    enabled: true
+    rate_limit_rps: 0.5
+    schedule_cron: "0 */12 * * *"
+
+  - id: prayagraj_nic_past_tenders
+    adapter: district_s3waas_notices
+    base_url: https://prayagraj.nic.in/past-notices/tenders/index.html/
+    enabled: true
+    rate_limit_rps: 0.5
+    schedule_cron: "0 2 * * 0"
+
+  - id: prayagraj_nic_recruitment
+    adapter: district_s3waas_notices
+    base_url: https://prayagraj.nic.in/notice_category/recruitment/
+    enabled: true
+    rate_limit_rps: 0.5
+    schedule_cron: "0 4 * * *"
+
+  - id: pda_prayagraj
+    adapter: development_authority_html
+    base_url: https://www.pdaprayagraj.org/
+    enabled: true
+    rate_limit_rps: 0.3
+    schedule_cron: "0 5 * * *"
+
+  - id: prayagraj_mc
+    adapter: municipal_corporation_html
+    base_url: https://www.prayagrajmc.up.gov.in/CitizenHome.html
+    enabled: true
+    rate_limit_rps: 0.3
+    schedule_cron: "0 6 * * *"
+
+  - id: lgd_portal
+    adapter: manual_lgd_csv
+    base_url: https://lgdirectory.gov.in/
+    enabled: false
+    schedule_cron: null
+
+  - id: etender_up
+    adapter: manual_upload
+    base_url: https://etender.up.nic.in/
+    enabled: false
+    schedule_cron: null

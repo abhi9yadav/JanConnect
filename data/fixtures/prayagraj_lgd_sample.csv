@@ -1,0 +1,7 @@
+entity_type,lgd_code,name_en,name_hi,aliases,parent_lgd_code,parent_entity_type,relationship_type,census_code
+STATE,9,Uttar Pradesh,उत्तर प्रदेश,UP|उत्तर प्रदेश,,,
+DISTRICT,146,Prayagraj,प्रयागराज,Allahabad|प्रयागराज|इलाहाबाद,9,STATE,ADMINISTRATIVE_PARENT,
+TEHSIL,793,Karchhana,करछना,करछना,146,DISTRICT,ADMINISTRATIVE_PARENT,
+BLOCK,1001,Chaka,चाका,चाका,793,TEHSIL,ADMINISTRATIVE_PARENT,
+VILLAGE,162310,Akodha,अकोढ़ा,अकोढ़ा,793,TEHSIL,ADMINISTRATIVE_PARENT,162310
+ASSEMBLY_CONSTITUENCY,261,Allahabad West,इलाहाबाद पश्चिम,Prayagraj West|इलाहाबाद पश्चिम,146,DISTRICT,ELECTORAL_OVERLAP,
